@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -183,9 +183,12 @@
             also find that claims in 10-Ks that AI cuts costs are a weak guide to what firms
             actually do.
           </p>
-          <figure class="pfig">
-            <img src="img/genai-h1b.png" alt="Event study of new H-1B positions requested by firms one standard deviation more exposed to generative AI, 2017 to 2026, relative to 2022: near zero before ChatGPT and falling to about minus 7 percent by 2026" width="1384" height="790" loading="lazy">
-            <figcaption>Requested new H-1B positions for firms one standard deviation more exposed to generative AI, relative to 2022, with 90% confidence intervals. Each year counts applications received from January to August.</figcaption>
+          <figure class="pfig wide">
+            <div class="pgrid">
+              <img src="img/genai-h1b.png" alt="Event study of new H-1B positions requested by firms one standard deviation more exposed to generative AI, 2017 to 2026, relative to 2022: near zero before ChatGPT and falling to about minus 7 percent by 2026" width="1384" height="790" loading="lazy">
+              <img src="img/genai-estimators.png" alt="Estimates across ten designs: the effect on new H-1B positions is negative in all of them and significant in most; the revenue effect is significant only in the two trend-based designs" width="1882" height="1055" loading="lazy">
+            </div>
+            <figcaption>Left: new H-1B positions per standard deviation of exposure, relative to 2022, counting applications received January to August of each year. Right: the same comparison across designs and estimators, for hiring and for revenue; filled markers are significant at 5%. The hiring drop is negative in every design; the revenue drop holds only against each firm&rsquo;s own pre-2022 trend. Intervals are 90%.</figcaption>
           </figure>
 
           <figure class="pfig wide">
@@ -229,6 +232,14 @@
             out slightly negative, so slow-moving fashion trends may explain part of the
             pattern, and we are working on that now.
           </p>
+          <figure class="pfig wide">
+            <div class="pgrid">
+              <img src="img/makeup-face.png" alt="Face diagram: in recessions eyeshadow color falls 0.30 standard deviations, lip saturation 0.20 and blush 0.16 relative to booms" width="1816" height="1347" loading="lazy">
+              <img src="img/makeup-yearly.png" alt="Yearly makeup color index and unemployment rise, 1976 to 2026: color dips in 1990 to 1992, 2008 to 2010 and 2020 when unemployment rises" width="1595" height="825" loading="lazy">
+            </div>
+            <figcaption>Left: change in each region&rsquo;s color in a recession month (unemployment 1.4 points above its 12-month low) compared with a boom month. Right: yearly makeup color index and the unemployment rise, drawn inverted; shaded bands are NBER recessions.</figcaption>
+          </figure>
+
           <figure class="pfig">
             <img src="img/makeup-unemployment.png" alt="Average detrended makeup color on Vogue covers grouped by how far unemployment is above its 12-month low: about plus 0.16 standard deviations with no rise and about minus 0.26 with a rise above one point" width="1385" height="826" loading="lazy">
             <figcaption>Covers grouped by how far unemployment in the cover month is above its 12-month low. Points are group means with 90% confidence intervals, after removing face framing, month effects and a cubic trend.</figcaption>
@@ -377,6 +388,6 @@
   <div>&copy; 2026 Qiushi Hua &middot; Gainesville, FL</div>
 </footer>
 
-<script src="site.js?v=16"></script>
+<script src="site.js?v=17"></script>
 </body>
 </html>
