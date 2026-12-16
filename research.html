@@ -155,8 +155,9 @@
   <section>
     <h2 class="subhead">Work in progress</h2>
     <p class="note lead">
-      Three papers with coauthors. Two look at AI in firms, and one at investment in
-      physical capital.
+      Four papers with coauthors. Two look at AI in firms, one uses computer vision to
+      measure makeup on magazine covers over the business cycle, and one studies
+      investment in physical capital.
     </p>
     <div class="paper-list">
       <article class="paper">
@@ -187,6 +188,36 @@
           <span class="tag">Local LLM</span>
           <span class="tag">Double ML</span>
           <span class="tag">Event study</span>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="yr">Ongoing</div>
+        <div>
+          <h3>Lipstick, Layoffs, and Looks: Business Cycles and Makeup Complexity</h3>
+          <p class="meta">With Yuchen Zhu and Qilin Zhang &middot; initial results</p>
+          <p class="abs">
+            Does makeup change when the economy turns? We measure the makeup on every
+            American <em>Vogue</em> cover from 1976 to 2026, 494 usable covers. Google&rsquo;s
+            pretrained face model, MediaPipe Face Landmarker, places 478 landmarks on each
+            face, and we compare the color of the lips, eyelids and cheeks with the same
+            face&rsquo;s skin. Each measure is adjusted for how the face is framed on the cover.
+          </p>
+          <p class="abs">
+            When unemployment rises above its 12-month low, covers that month are less
+            colorful. Eyeshadow color falls about 0.2 standard deviations per standard
+            deviation of the rise, and lips move the same way. Covers in NBER recession
+            months are about a third of a standard deviation less colorful. Overall makeup
+            intensity does not change, so the shift is to less color, not less makeup. The
+            eyeshadow result holds under double machine learning with photographer,
+            editor and cover-star controls. A placebo with future unemployment also comes
+            out slightly negative, so slow-moving fashion trends may explain part of the
+            pattern, and we are working on that now.
+          </p>
+          <span class="tag">Computer vision</span>
+          <span class="tag">MediaPipe</span>
+          <span class="tag">Business cycles</span>
+          <span class="tag">Double ML</span>
         </div>
       </article>
 
