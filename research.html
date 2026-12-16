@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -186,6 +186,16 @@
           <figure class="pfig">
             <img src="img/genai-h1b.png" alt="Event study of new H-1B positions requested by firms one standard deviation more exposed to generative AI, 2017 to 2026, relative to 2022: near zero before ChatGPT and falling to about minus 7 percent by 2026" width="1384" height="790" loading="lazy">
             <figcaption>Requested new H-1B positions for firms one standard deviation more exposed to generative AI, relative to 2022, with 90% confidence intervals. Each year counts applications received from January to August.</figcaption>
+          </figure>
+
+          <figure class="pfig wide">
+            <div class="pgrid">
+              <img src="img/genai-twogroup.png" alt="Mean of log new H-1B positions, net of the industry-year mean, for the top and bottom fifth of firms by exposure, 2017 to 2025: the top fifth falls after 2022 while the bottom fifth does not" width="1107" height="780" loading="lazy">
+              <img src="img/genai-sdid.png" alt="Synthetic difference-in-differences: the top fifth of firms by exposure tracks its synthetic control through 2022 and falls below it afterwards, an average effect of minus 5.5 percent" width="1109" height="780" loading="lazy">
+              <img src="img/genai-warn.png" alt="Event study of the probability of any WARN mass-layoff notice: near zero after 2022, with a dip in 2020" width="1110" height="780" loading="lazy">
+              <img src="img/genai-levels.png" alt="Change in new H-1B positions by prevailing-wage level, 2023 to 2026: about minus 7 percent at level I and minus 10 percent at level II, near zero at levels III and IV" width="1111" height="781" loading="lazy">
+            </div>
+            <figcaption>Top left: firms in the top and bottom fifth of exposure, each net of its industry-year mean. Top right: the top fifth against a synthetic control built from less exposed firms. Bottom left: the chance that a firm files any WARN mass-layoff notice, per standard deviation of exposure, relative to 2022. Bottom right: new H-1B positions by wage level, 2023 to 2026. Intervals are 90%. Shaded years follow ChatGPT.</figcaption>
           </figure>
 
           <span class="tag">Generative AI</span>
@@ -367,6 +377,6 @@
   <div>&copy; 2026 Qiushi Hua &middot; Gainesville, FL</div>
 </footer>
 
-<script src="site.js?v=15"></script>
+<script src="site.js?v=16"></script>
 </body>
 </html>
