@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -77,9 +77,9 @@
             as well as its scale.
           </p>
 
-          <figure class="pfig">
-            <img src="img/jmp-patents-asymmetry.jpg" alt="Impulse responses of total patent counts over twenty quarters: after an expansionary shock the response is negative, falling to about minus 5.7; after a contractionary shock it is mostly positive with a wide band" width="1167" height="875" loading="lazy">
-            <figcaption>Total patent count after a 100 basis point expansionary shock (solid) and contractionary shock (dashed), by quarter since the shock, with 90% confidence bands. Easier policy lowers the number of patents, and tighter policy pushes it the other way, though less precisely.</figcaption>
+          <figure class="pfig wide">
+            <img src="img/jmp-asymmetry-3.png" alt="Three impulse response panels over twenty quarters for an expansionary and a contractionary 100 basis point shock: the R&amp;D investment rate, cumulative knowledge capital and the total patent count" width="2379" height="722" loading="lazy">
+            <figcaption>Responses to a 100 basis point expansionary shock (solid) and contractionary shock (dashed), by quarter since the shock, with 90% confidence bands. Easier policy raises R&amp;D and builds up knowledge capital while the number of patents falls; tighter policy moves each of them the other way, less precisely.</figcaption>
           </figure>
 
           <h4>Data</h4>
@@ -183,6 +183,11 @@
             also find that claims in 10-Ks that AI cuts costs are a weak guide to what firms
             actually do.
           </p>
+          <figure class="pfig">
+            <img src="img/genai-h1b.png" alt="Event study of new H-1B positions requested by firms one standard deviation more exposed to generative AI, 2017 to 2026, relative to 2022: near zero before ChatGPT and falling to about minus 7 percent by 2026" width="1384" height="790" loading="lazy">
+            <figcaption>Requested new H-1B positions for firms one standard deviation more exposed to generative AI, relative to 2022, with 90% confidence intervals. Each year counts applications received from January to August.</figcaption>
+          </figure>
+
           <span class="tag">Generative AI</span>
           <span class="tag">Hiring</span>
           <span class="tag">Local LLM</span>
@@ -214,6 +219,11 @@
             out slightly negative, so slow-moving fashion trends may explain part of the
             pattern, and we are working on that now.
           </p>
+          <figure class="pfig">
+            <img src="img/makeup-unemployment.png" alt="Average detrended makeup color on Vogue covers grouped by how far unemployment is above its 12-month low: about plus 0.16 standard deviations with no rise and about minus 0.26 with a rise above one point" width="1385" height="826" loading="lazy">
+            <figcaption>Covers grouped by how far unemployment in the cover month is above its 12-month low. Points are group means with 90% confidence intervals, after removing face framing, month effects and a cubic trend.</figcaption>
+          </figure>
+
           <span class="tag">Computer vision</span>
           <span class="tag">MediaPipe</span>
           <span class="tag">Business cycles</span>
@@ -261,6 +271,11 @@
             import-exposure control the sign flips, because AI-intensive retailers are also the
             larger and more import-reliant firms that the tariffs exposed.
           </p>
+          <figure class="pfig">
+            <img src="img/ai-postings.png" alt="Share of job postings asking for AI skills, 2010 to 2023, for all jobs, marketing jobs and supply-chain jobs, rising from under 0.25 percent to between 1.25 and 2 percent by 2022" width="1373" height="790" loading="lazy">
+            <figcaption>Share of job postings that ask for AI skills, summed over the firms in our sample, for all jobs and for postings in the marketing and supply-chain categories.</figcaption>
+          </figure>
+
           <span class="tag">AI adoption</span>
           <span class="tag">Working capital</span>
           <span class="tag">Job postings</span>
@@ -352,6 +367,6 @@
   <div>&copy; 2026 Qiushi Hua &middot; Gainesville, FL</div>
 </footer>
 
-<script src="site.js?v=14"></script>
+<script src="site.js?v=15"></script>
 </body>
 </html>
